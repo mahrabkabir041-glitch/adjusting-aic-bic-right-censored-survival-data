@@ -1,0 +1,9 @@
+# Core dependencies imported by survival_ic_full_analysis.ipynb
+numpy
+scipy
+pandas
+matplotlib
+
+# Notebook display and interactive execution
+ipython
+jupyterlab
